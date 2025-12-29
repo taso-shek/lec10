@@ -1,0 +1,25 @@
+@media (max-width:768px) {
+
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 200px;
+    display: none;
+  }
+
+  .burger-toggle:checked ~ .nav {
+    display: block;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    padding: 15px;
+  }
+}
+
